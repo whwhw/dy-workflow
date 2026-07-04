@@ -1,11 +1,11 @@
 ---
 name: douyin-daily-report
-description: Use when the user wants to collect Douyin creator data, compare it with historical video performance, generate a daily operation report, write structured markdown/json outputs, or render the results into a fixed HTML daily report template.
+description: 自动采集抖音运营数据，分析账号问题、增长瓶颈和异常波动，并给出解决方案与下一步计划；基于 Codex 的 Computer Use 电脑控制能力运行，最终生成结构化数据、Markdown 日报和 HTML 报告。
 ---
 
 # Douyin Daily Report
 
-用于抖音运营日报自动化。
+用于抖音运营日报自动化。它会自动采集抖音运营数据，分析账号问题、增长瓶颈和异常波动，并给出解决方案与下一步计划。这个工作流基于 Codex 的 Computer Use 电脑控制能力执行平台数据采集，并通过固定模板生成稳定的运营分析报告。
 
 目标：
 
